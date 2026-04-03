@@ -1,0 +1,61 @@
+============================================================
+  CUSTOMER SEGMENT PROFILES
+  K-Means Clustering (K=4) — Telecom Churn Analysis
+============================================================
+
+  SEGMENT 1 — HIGH-VALUE, HIGH-RISK
+  ──────────────────────────────────────────────────────
+  Customers                : 2,378
+  Avg Tenure               : 19.7 months
+  Avg Monthly Bill         : $75.30
+  Churn Rate               : 26.0%
+  Avg Services             : 4.0
+  Revenue at Risk          : $46,556/month
+  Risk Label               : 🔴 CRITICAL RISK
+
+  📌 Description: High monthly charges + low tenure + high churn. These are new, expensive-plan customers who leave quickly. Priority: immediate onboarding + retention offer.
+
+  SEGMENT 0 — PRICE-SENSITIVE CHURNERS
+  ──────────────────────────────────────────────────────
+  Customers                : 2,123
+  Avg Tenure               : 55.1 months
+  Avg Monthly Bill         : $80.16
+  Churn Rate               : 20.0%
+  Avg Services             : 3.9
+  Revenue at Risk          : $34,036/month
+  Risk Label               : 🟠 HIGH RISK
+
+  📌 Description: Medium charges but churning above average. Likely month-to-month customers watching their spend. Priority: offer discounted annual plan.
+
+  SEGMENT 3 — STABLE MAINSTREAM
+  ──────────────────────────────────────────────────────
+  Customers                : 1,055
+  Avg Tenure               : 35.7 months
+  Avg Monthly Bill         : $66.17
+  Churn Rate               : 19.0%
+  Avg Services             : 3.3
+  Revenue at Risk          : $13,264/month
+  Risk Label               : 🟡 MEDIUM RISK
+
+  📌 Description: Average tenure, average charges, moderate churn. The broad middle. Priority: keep engaged with loyalty rewards.
+
+  SEGMENT 2 — LOYAL VETERANS
+  ──────────────────────────────────────────────────────
+  Customers                : 1,487
+  Avg Tenure               : 36.6 months
+  Avg Monthly Bill         : $28.10
+  Churn Rate               : 14.0%
+  Avg Services             : 1.0
+  Revenue at Risk          : $5,850/month
+  Risk Label               : 🟢 LOW RISK
+
+  📌 Description: Long tenure, highest total spend, lowest churn. Your best customers. Priority: upsell premium services + treat as VIPs.
+
+============================================================
+  BUSINESS PRIORITY ORDER FOR RETENTION
+============================================================
+  1. Target Segment 0 (Critical Risk) → call within 48 hours
+  2. Target Segment 1 (High Risk)     → email + discount offer
+  3. Monitor Segment 2 (Medium Risk)  → loyalty check-in
+  4. Reward Segment 3 (Loyal)         → VIP upgrade + upsell
+============================================================

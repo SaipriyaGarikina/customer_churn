@@ -1,0 +1,36 @@
+============================================================
+  ML MODEL SUMMARY — v3.0
+============================================================
+
+  MODELS: Logistic Regression  +  Random Forest
+
+  COMPARISON:
+
+  Metric                     LR         RF
+  Accuracy               0.6451     0.6948
+  Auc                    0.7041     0.7057
+  Precision              0.3239     0.3551
+  Recall                 0.6771     0.6042
+  F1                     0.4382     0.4473
+
+  Best Model (AUC): Random Forest
+
+  WHY AUC-ROC MATTERS MORE THAN ACCURACY:
+  If 80% of customers don't churn, a model that always says
+  'No Churn' gets 80% accuracy but catches ZERO churners.
+  AUC measures ranking ability, which is what retention teams need.
+
+  TOP 5 FEATURES (Random Forest, Gini importance):
+    Contract                 : 0.2114
+    MonthlyCharges           : 0.1923
+    tenure                   : 0.1331
+    TotalCharges             : 0.1299
+    InternetService          : 0.0577
+
+  CONFUSION MATRIX (Random Forest):
+    True Negatives  (TN):  805  Correctly said no churn
+    False Positives (FP):  316  Said churn; customer stayed
+    False Negatives (FN):  114  MISSED churners (costly!)
+    True Positives  (TP):  174  Correctly caught churners
+
+============================================================

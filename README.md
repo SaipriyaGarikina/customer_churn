@@ -6,25 +6,6 @@
 
 ---
 
-## 🏆 What Makes This Top 5% (Not Just 80%)
-
-| Feature | v1 | v2 | v3 |
-|---|---|---|---|
-| Clean modular Python code | ❌ | ✅ | ✅ |
-| Real-world messy dataset | ❌ | ✅ | ✅ |
-| Logistic Regression model | ❌ | ✅ | ✅ |
-| **Random Forest model** | ❌ | ❌ | ✅ **NEW** |
-| **LR vs RF comparison table** | ❌ | ❌ | ✅ **NEW** |
-| **RF feature importance (Gini)** | ❌ | ❌ | ✅ **NEW** |
-| **Churn prediction CSV (all customers)** | ❌ | ❌ | ✅ **NEW** |
-| **K-Means customer segmentation** | ❌ | ❌ | ✅ **NEW** |
-| **18 professional charts** | ❌ | ❌ | ✅ **NEW** |
-| Advanced SQL (window functions) | ❌ | ✅ | ✅ |
-| Flask churn prediction API | ❌ | ✅ | ✅ |
-| Power BI guide with full DAX | ❌ | ✅ | ✅ |
-| Strategic business insights ($$) | ❌ | ✅ | ✅ |
-
----
 
 ## 📁 Project Structure
 
@@ -152,14 +133,6 @@ churn_v3/
  churn probability and recommended action in real time."
 ```
 
----
 
-## 💼 Resume Line (Copy This)
-
-> **Customer Churn Analysis & Prediction System** | Python · SQL · Power BI · Flask
->
-> Analysed 7K+ telecom records; trained Logistic Regression + Random Forest (AUC 0.706); built REST API for real-time churn prediction; K-Means segmentation identified 4 customer types with 12–30% churn variance; created 3-page Power BI dashboard with DAX; quantified $1.27M annual revenue at risk with 5 strategic recommendations.
-
----
 
 
